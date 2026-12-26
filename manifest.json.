@@ -1,0 +1,17 @@
+{
+  "name": "DONSKIY RADAR",
+  "short_name": "RADAR",
+  "description": "Курсы валют USD/RUB и другие валюты",
+  "start_url": "/DonskiyRadar/",
+  "scope": "/DonskiyRadar/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0ABAB5",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
